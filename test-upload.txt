@@ -1,0 +1,11 @@
+姓名：张三
+手机号：13800138000
+邮箱：zhang@example.com
+
+教育背景：XX大学 计算机科学 本科 2018-2022
+
+工作经历：
+2022-2025 XX科技公司 Java后端工程师
+负责用户管理系统的开发维护，使用 Spring Boot + MySQL + Redis
+
+技能：Java、Spring Boot、MySQL、Redis、Git、Linux

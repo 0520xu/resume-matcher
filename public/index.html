@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>简历匹配分析工具</title>
+  <link rel="stylesheet" href="/public/assets/tailwind.css">
+  <script src="/public/assets/icons.js"></script>
+  <link rel="icon" href="/public/favicon.ico">
+  <style>
+    :root {
+      --c-primary: #E8AEAE;
+      --c-primary-hover: #D99E9E;
+      --c-primary-bg: #FFF5F5;
+      --c-primary-text: #B07060;
+      --c-sidebar-start: #E8AEAE;
+      --c-sidebar-end: #D99E9E;
+      --c-accent: #C8B0A8;
+      --c-accent-hover: #B5A8A0;
+      --c-text-title: #1C1917;
+      --c-text-body: #8A7A72;
+      --c-text-muted: #B5A8A0;
+      --c-text-label: #C0B0A8;
+      --c-text-action: #D07070;
+      --c-border: #EDE0D5;
+      --c-border-light: #F0E8E0;
+      --c-bg-hover: #F0E4DA;
+      --c-bg-card: #FFFFFF;
+      --c-bg-page: #FAF0E6;
+    }
+    .stat-card { transition: all 0.2s ease; cursor: default; }
+    .stat-card:hover { transform: translateY(-2px); }
+  </style>
+</head>
+<body class="h-screen flex">
+  <!-- 侧边栏 -->
+  <aside id="sidebar" class="hidden w-56 flex flex-col shrink-0">
+  </aside>
+
+  <!-- 主内容区 -->
+  <main id="main" class="flex-1 bg-gray-100 overflow-auto">
+  </main>
+
+  <!-- 入口模块 -->
+  <script type="module" src="/public/assets/app.js"></script>
+</body>
+</html>

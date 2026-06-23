@@ -1,0 +1,83 @@
+{
+  "name": "resume-matcher",
+  "author": "resume-matcher",
+  "version": "0.1.0",
+  "description": "简历与岗位批量匹配分析工具",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "dev:electron": "electron .",
+    "start:electron": "electron .",
+    "build:win": "electron-builder --win",
+    "build:mac": "electron-builder --mac",
+    "build:linux": "electron-builder --linux"
+  },
+  "build": {
+    "appId": "com.resumematcher.app",
+    "productName": "简历岗位批量匹配分析工具",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "server.js",
+      "lib/**/*",
+      "handlers/**/*",
+      "public/**/*",
+      "build/**/*",
+      "package.json"
+    ],
+    "asarUnpack": [
+      "server.js",
+      "package.json",
+      "public/**/*",
+      "lib/**/*",
+      "handlers/**/*",
+      "node_modules/better-sqlite3/**/*",
+      "node_modules/bindings/**/*",
+      "node_modules/file-uri-to-path/**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "build/icon.png",
+      "certificateSubjectName": null,
+      "signDlls": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "简历岗位批量匹配分析工具"
+    },
+    "extraResources": [
+      {
+        "from": "data",
+        "to": "data",
+        "filter": [
+          "**/*",
+          "!**/*.db",
+          "!**/*.db-wal",
+          "!**/*.db-shm"
+        ]
+      }
+    ]
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "esbuild": "^0.28.1",
+    "lucide": "^1.21.0",
+    "tailwindcss": "3.4"
+  },
+  "devDependencies": {
+    "electron": "^28.3.3",
+    "electron-builder": "^24.0.0"
+  }
+}
